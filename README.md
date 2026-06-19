@@ -46,7 +46,7 @@ This backend runs natively with zero bloat frameworks or external heavy environm
 
 ```bash
 # Clone the core architecture
-git clone https://github.com
+git clone https://github.com/trippy-anshu/cyberpunk-merchant-core.git
 
 # Jump directly into the application space
 cd cyberpunk-merchant-core
